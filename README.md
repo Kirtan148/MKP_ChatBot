@@ -63,4 +63,4 @@ This project is configured for **Render**. Simply connect your GitHub repository
 - Document grounding (RAG) expects readable text-based formats (PDF, TXT, DOCX).
 
 ## Live Demo
-[Link Placeholder]
+https://mkp-chatbot-ai.streamlit.app
