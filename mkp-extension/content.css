@@ -1,0 +1,63 @@
+#mkp-launcher {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 64px;
+  height: 64px;
+  background: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  user-select: none;
+  animation: mkp-float 3s ease-in-out infinite;
+  overflow: hidden;
+}
+
+#mkp-launcher img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 4px;
+}
+
+#mkp-launcher:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes mkp-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+#mkp-widget-frame {
+  position: fixed;
+  bottom: 92px;
+  right: 24px;
+  width: 370px;
+  height: 500px;
+  border: none;
+  border-radius: 18px;
+  z-index: 2147483646;
+  display: none;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  transform: translateY(20px);
+  opacity: 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  pointer-events: auto;
+}
+
+#mkp-widget-frame.mkp-open {
+  display: block;
+  transform: translateY(0);
+  opacity: 1;
+}

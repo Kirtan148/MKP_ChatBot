@@ -1,0 +1,86 @@
+@use '@angular/material' as mat;
+@use './theme-variables';
+
+// Core Angular Material Styles
+@include mat.core();
+
+// Smooth transitions
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+// --- Light Theme ---
+.light-theme {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f7f8;
+  --bg-tertiary: #e9e9eb;
+  --text-primary: #1a1a1a;
+  --text-secondary: #6e6e80;
+  --text-muted: #9a9ab0;
+  --border-color: #e5e5e5;
+  --message-user-bg: #10a37f;
+  --message-user-text: #ffffff;
+  --message-bot-bg: #f7f7f8;
+  --message-bot-text: #1a1a1a;
+  --input-bg: #ffffff;
+  --input-border: #e5e5e5;
+  
+  @include mat.all-component-themes(theme-variables.$chatbot-light-theme);
+}
+
+// --- Dark Theme ---
+.dark-theme {
+  --bg-primary: #212121;
+  --bg-secondary: #2f2f2f;
+  --bg-tertiary: #3a3a3a;
+  --text-primary: #ececec;
+  --text-secondary: #a1a1a1;
+  --text-muted: #6b6b6b;
+  --border-color: #3a3a3a;
+  --message-user-bg: #10a37f;
+  --message-user-text: #ffffff;
+  --message-bot-bg: #2f2f2f;
+  --message-bot-text: #ececec;
+  --input-bg: #2f2f2f;
+  --input-border: #3a3a3a;
+  
+  @include mat.all-component-themes(theme-variables.$chatbot-dark-theme);
+}
+
+// --- Global Component Styles ---
+.mat-toolbar {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05) !important;
+}
+
+.mat-sidenav {
+  border-right: 1px solid var(--border-color) !important;
+}
+
+.mat-drawer-container {
+  background-color: var(--bg-primary) !important;
+}
+
+// Scrollbar styling
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}

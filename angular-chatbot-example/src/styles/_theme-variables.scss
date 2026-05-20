@@ -1,0 +1,27 @@
+@use '@angular/material' as mat;
+
+// Light Theme Palette
+$chatbot-light-primary: mat.define-palette(mat.$indigo-palette, 600);
+$chatbot-light-accent: mat.define-palette(mat.$teal-palette, 500);
+$chatbot-light-warn: mat.define-palette(mat.$red-palette);
+
+$chatbot-light-theme: mat.define-light-theme((
+  color: (
+    primary: $chatbot-light-primary,
+    accent: $chatbot-light-accent,
+    warn: $chatbot-light-warn,
+  )
+));
+
+// Dark Theme Palette
+$chatbot-dark-primary: mat.define-palette(mat.$indigo-palette, 500);
+$chatbot-dark-accent: mat.define-palette(mat.$teal-palette, 400);
+$chatbot-dark-warn: mat.define-palette(mat.$red-palette);
+
+$chatbot-dark-theme: mat.define-dark-theme((
+  color: (
+    primary: $chatbot-dark-primary,
+    accent: $chatbot-dark-accent,
+    warn: $chatbot-dark-warn,
+  )
+));
